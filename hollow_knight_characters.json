@@ -1,0 +1,102 @@
+[
+  {
+    "name": "The Knight",
+    "role": "Protagonist",
+    "location": "Various (explores Hallownest)"
+  },
+  {
+    "name": "Hornet",
+    "role": "Ally/Enemy",
+    "location": "Greenpath, Deepnest, others"
+  },
+  {
+    "name": "The Pale King",
+    "role": "Ruler of Hallownest",
+    "location": "White Palace (Dream realm)"
+  },
+  {
+    "name": "The Radiance",
+    "role": "Main Antagonist",
+    "location": "Temple of the Black Egg"
+  },
+  {
+    "name": "Grimm",
+    "role": "Leader of the Grimm Troupe",
+    "location": "Grimm Troupe Tent"
+  },
+  {
+    "name": "The White Lady",
+    "role": "Survivor, Higher Being",
+    "location": "Queen\u2019s Gardens"
+  },
+  {
+    "name": "Quirrel",
+    "role": "Wanderer, Helper",
+    "location": "Various (near landmarks)"
+  },
+  {
+    "name": "Zote the Mighty",
+    "role": "Overconfident Fool",
+    "location": "Dirtmouth, Colosseum of Fools"
+  },
+  {
+    "name": "Bretta",
+    "role": "Admirer of the Knight",
+    "location": "Dirtmouth"
+  },
+  {
+    "name": "Tiso",
+    "role": "Glory-Seeking Warrior",
+    "location": "Dirtmouth, Colosseum of Fools"
+  },
+  {
+    "name": "Myla",
+    "role": "Infected Miner",
+    "location": "Crystal Peak"
+  },
+  {
+    "name": "Cloth",
+    "role": "Brave Warrior",
+    "location": "Fungal Wastes, Queen\u2019s Gardens"
+  },
+  {
+    "name": "Cornifer",
+    "role": "Cartographer",
+    "location": "Various (near new areas)"
+  },
+  {
+    "name": "Iselda",
+    "role": "Map Shop Owner",
+    "location": "Dirtmouth"
+  },
+  {
+    "name": "Lemm",
+    "role": "Relic Collector",
+    "location": "City of Tears"
+  },
+  {
+    "name": "Elderbug",
+    "role": "Guide for Beginners",
+    "location": "Dirtmouth"
+  },
+  {
+    "name": "The Hollow Knight",
+    "role": "Vessel for Sealing Infection",
+    "location": "Temple of the Black Egg"
+  },
+  {
+    "name": "The Hunter",
+    "role": "Provides the Hunter's Journal",
+    "location": "Hunters Hut, Greenpath"
+  },
+  {
+    "name": "Nailmaster Sheo",
+    "role": "Former Nailmaster, Artist",
+    "location": "Greenpath"
+  },
+  {
+    "name": "Grubfather",
+    "role": "Caretaker of Grubs",
+    "location": "Forgotten Crossroads"
+  }
+]
